@@ -2,7 +2,7 @@
 
 A personal portfolio site for Md Imtiaz, an aspiring web developer from Bangladesh.
 
-**Live demo:** [https://imtiazmahmud3438-ops.github.io/portfolio/](https://imtiazmahmud3438-ops.github.io/portfolio/)
+**Live demo:** [https://imtiazcyou.github.io/portfolio/](https://imtiazcyou.github.io/portfolio/)
 
 ![Screenshot of the portfolio homepage](screenshot.png)
 
@@ -12,7 +12,7 @@ A personal portfolio site for Md Imtiaz, an aspiring web developer from Banglade
 - Hero, about, skills, projects, and contact sections
 - Project cards linking to the live Weather App, Quiz Game, and imtiaz-cyou preview, plus their GitHub repositories
 - Dark and light themes, remembered in `localStorage`
-- Contact links to [imtiaz.cyou](https://imtiaz.cyou) and the [GitHub profile](https://github.com/imtiazmahmud3438-ops)
+- Contact links to [imtiaz.cyou](https://imtiaz.cyou) and the [GitHub profile](https://github.com/imtiazcyou)
 
 ## Tech
 
