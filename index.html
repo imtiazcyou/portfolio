@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Md Imtiaz — aspiring web developer from Bangladesh." />
+  <title>Md Imtiaz — Web Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c10'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23d4a054'%3EMI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="#top">MI</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Aspiring Web Developer · Bangladesh</p>
+      <h1>Md Imtiaz</h1>
+      <p class="lede">I build small, useful web projects and learn in public — curious about web development, content creation, and gaming.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="https://imtiaz.cyou" target="_blank" rel="noopener noreferrer">imtiaz.cyou</a>
+        <a class="btn btn-ghost" href="https://github.com/imtiazmahmud3438-ops" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>A short introduction</h2>
+      </div>
+      <div class="about-grid">
+        <p>I'm Md Imtiaz, an aspiring web developer from Bangladesh. I'm interested in web development, content creation and gaming, and I spend my time turning ideas into simple websites and apps I can share.</p>
+        <p>This site is a snapshot of what I'm working on right now — a weather app powered by open data, a quiz game with a local question bank, and a React recreation of my site <a href="https://imtiaz.cyou" target="_blank" rel="noopener noreferrer">imtiaz.cyou</a>.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <ul class="skill-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>TypeScript</li>
+        <li>Vite</li>
+        <li>Tailwind CSS</li>
+        <li>Responsive Design</li>
+        <li>Git &amp; GitHub</li>
+        <li>GitHub Pages</li>
+        <li>REST APIs</li>
+        <li>UI Design Basics</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I've built</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual weather-visual" aria-hidden="true">
+            <span class="pv-temp">28°</span>
+            <span class="pv-label">Dhaka</span>
+          </div>
+          <div class="project-body">
+            <h3>Weather App</h3>
+            <p>Search any city, or use your location, to see current conditions and a 7-day forecast. Supports °C/°F and runs on the free Open-Meteo API — no key required.</p>
+            <div class="project-links">
+              <a class="btn btn-primary" href="https://imtiazmahmud3438-ops.github.io/weather-app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a class="btn btn-ghost" href="https://github.com/imtiazmahmud3438-ops/weather-app" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual quiz-visual" aria-hidden="true">
+            <span class="pv-temp">?</span>
+            <span class="pv-label">4 categories</span>
+          </div>
+          <div class="project-body">
+            <h3>Quiz Game</h3>
+            <p>A timed multiple-choice quiz with General Knowledge, Science, Bangladesh, and Tech categories, a progress bar, scoring, and high scores saved in your browser.</p>
+            <div class="project-links">
+              <a class="btn btn-primary" href="https://imtiazmahmud3438-ops.github.io/quiz-game/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a class="btn btn-ghost" href="https://github.com/imtiazmahmud3438-ops/quiz-game" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual site-visual" aria-hidden="true">
+            <span class="pv-temp">.cyou</span>
+            <span class="pv-label">React + Vite</span>
+          </div>
+          <div class="project-body">
+            <h3>imtiaz-cyou</h3>
+            <p>A source recreation of my site imtiaz.cyou — a digital marketplace UI built with React, TypeScript, Vite, and Tailwind CSS. The GitHub Pages preview is for the design and code only; live orders stay on the official site.</p>
+            <div class="project-links">
+              <a class="btn btn-primary" href="https://imtiazmahmud3438-ops.github.io/imtiaz-cyou/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a class="btn btn-ghost" href="https://github.com/imtiazmahmud3438-ops/imtiaz-cyou" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect</h2>
+      </div>
+      <p>You can reach me through my website or on GitHub. Feel free to look around the repositories, open an issue, or follow along as I add new projects.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://imtiaz.cyou" target="_blank" rel="noopener noreferrer">imtiaz.cyou</a>
+        <a class="btn btn-ghost" href="https://github.com/imtiazmahmud3438-ops" target="_blank" rel="noopener noreferrer">github.com/imtiazmahmud3438-ops</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Md Imtiaz. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
